@@ -1,14 +1,14 @@
-Descripción de la organización del código en ficheros y funciones
+#Descripción de la organización del código en ficheros y funciones
 
-Ordenados por orden de ejecución
+##Ordenados por orden de ejecución
  
 
-1-Fichero Modografico (modogr.asm) carga el modo grafico de la pantalla virtual en 320X200
-2-Funcion Guardar, guarda en una variable auxiliar la dirección de la rutina de tratamiento de interrupción actual
-3-Funcion Pintar_tablero, que a su vez llama al fichero dibujaFotograma (dfoto.asm)
-4-Fichero Refrescar (refresca.asm)
-5-Funcion terminar, la encargada de finalizar la ejecucion del programa
-6-Estados:
+*1-Fichero Modografico (modogr.asm) carga el modo grafico de la pantalla virtual en 320X200
+*2-Funcion Guardar, guarda en una variable auxiliar la dirección de la rutina de tratamiento de interrupción actual
+*3-Funcion Pintar_tablero, que a su vez llama al fichero dibujaFotograma (dfoto.asm)
+*4-Fichero Refrescar (refresca.asm)
+*5-Funcion terminar, la encargada de finalizar la ejecucion del programa
+*6-Estados:
 	-La X representa cualquier otra tecla o en caso de ser ESC iria al “estado” finaliza
 
 
