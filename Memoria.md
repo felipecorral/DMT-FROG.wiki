@@ -21,23 +21,23 @@
 0	Estado CERO esquina superior izquierda
 cero:
 
-CMP array_teclas[dch],1
-	JnZ derecha_no
-	mov array_teclas[dch],0
-	call derecha0
-	jmp bucle
-derecha_no:	
-CMP array_teclas[abj],1
-	JnZ abajo_no
-	mov array_teclas[abj],0
-	call abajo0
-	jmp bucle
-abajo_no:
-CMP array_teclas[escape], 1
-   JZ  mini_finalizar0
-MOv array_teclas[izq],0 ;limpiamos las teclas q sobran
-MOv array_teclas[arr],0 ;limpiamos las teclas q sobran
-JMP cero  
+    CMP array_teclas[dch],1
+	    JnZ derecha_no
+            mov array_teclas[dch],0
+            call derecha0
+	    jmp bucle
+    derecha_no:	
+    CMP array_teclas[abj],1
+	    JnZ abajo_no
+	    mov array_teclas[abj],0
+	    call abajo0
+	    jmp bucle
+    abajo_no:
+    CMP array_teclas[escape], 1
+    JZ  mini_finalizar0
+    MOv array_teclas[izq],0 ;limpiamos las teclas q sobran
+    MOv array_teclas[arr],0 ;limpiamos las teclas q sobran
+    JMP cero  
 
 
 
