@@ -18,8 +18,7 @@
 
 
 
-0	Estado CERO esquina superior izquierda
-cero:
+0	Estado CERO esquina superior izquierda cero:
 
     CMP array_teclas[dch],1
 	    JnZ derecha_no
@@ -42,10 +41,8 @@ cero:
 
 
 
+1	Estado UNO esquina superior derecha uno:
 
-
-1	Estado UNO esquina superior derecha
-uno:
     CMP array_teclas[izq],1
 	    JnZ izquierda_no
    	    mov array_teclas[izq],0
@@ -64,8 +61,8 @@ uno:
     MOv array_teclas[arr],0 ;limpiamos las teclas q sobran
     JMP uno
 
-2	Estado DOS esquina inferior izquierda
-dos:
+2	Estado DOS esquina inferior izquierda dos:
+
     CMP array_teclas[arr],1
 	    JnZ arriba2_no
  	    mov array_teclas[arr],0
@@ -86,6 +83,7 @@ dos:
 
 3	Estado TRES esquina inferior derecha
 tres:
+
     CMP array_teclas[izq],1
 	    JnZ izquierda3_no
 	    mov array_teclas[izq],0
@@ -106,6 +104,7 @@ tres:
 
 4	Estado CUATRO pasillo superior
 cuatro:
+
     CMP array_teclas[dch],1
 	    JnZ derecha4_no
 	    mov array_teclas[dch],0
@@ -131,6 +130,7 @@ cuatro:
 
 5	Estado CINCO pasillo derecho
 cinco:
+
     CMP array_teclas[abj],1
 	    JZ abajo5
     CMP array_teclas[arr],1
@@ -140,41 +140,43 @@ cinco:
    	    mov array_teclas[izq],0
 	call izquierda5
 	jmp bucle
-izquierda5_no:
-CMP array_teclas[escape], 1
-   JZ  medio_finalizar
-MOv array_teclas[dch],0 ;limpiamos las teclas q sobran
-JMP cinco
+    izquierda5_no:
+    CMP array_teclas[escape], 1
+       JZ  medio_finalizar
+     MOv array_teclas[dch],0 ;limpiamos las teclas q sobran
+    JMP cinco
 
 
 
 6	Estado SEIS pasillo inferior
 seis:
-CMP array_teclas[dch],1
-	JnZ derecha6_no
-	mov array_teclas[dch],0
-	call derecha6
-	jmp bucle
-derecha6_no:
-CMP array_teclas[izq],1
-	JnZ izquierda6_no
-	mov array_teclas[izq],0
-	call izquierda6
-	jmp bucle
-izquierda6_no:
-CMP array_teclas[arr],1
-	JnZ arriba6_no
-	mov array_teclas[arr],0
-	call arriba6
-	jmp bucle
-arriba6_no:
-CMP array_teclas[escape],1
-	JZ super_finalizar
-MOv array_teclas[abj],0 ;limpiamos las teclas q sobran
-JMP seis
+
+    CMP array_teclas[dch],1
+	    JnZ derecha6_no
+   	    mov array_teclas[dch],0
+	    call derecha6
+	    jmp bucle
+    derecha6_no:
+    CMP array_teclas[izq],1
+	    JnZ izquierda6_no
+	    mov array_teclas[izq],0
+	    call izquierda6
+	    jmp bucle
+    izquierda6_no:
+    CMP array_teclas[arr],1
+	    JnZ arriba6_no
+	    mov array_teclas[arr],0
+	    call arriba6
+	    jmp bucle
+    arriba6_no:
+    CMP array_teclas[escape],1
+	    JZ super_finalizar
+    MOv array_teclas[abj],0 ;limpiamos las teclas q sobran
+    JMP seis
 
 7	Estado SIETE pasillo izquierda	
 siete:
+
 CMP array_teclas[abj],1
 	JnZ abajo7_no
 	mov array_teclas[abj],0
