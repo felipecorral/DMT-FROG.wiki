@@ -4,3 +4,6 @@ Welcome to the DMT-FROG wiki!
 
 
 DTM Frog: Juego que consiste en ir rellenando el tablero de hojas hasta completarlo, pero cuidado, si pisas donde ya había hoja, volverás a dejarlo vacío; suerte.
+
+
+![gracias](https://cloud.githubusercontent.com/assets/14233898/10342448/5fba5924-6d19-11e5-8f4b-dd281ac21d11.jpg)
