@@ -3,22 +3,22 @@
 ##Ordenados por orden de ejecución
  
 
-*1-Fichero Modografico (modogr.asm) carga el modo grafico de la pantalla virtual en 320X200
+**1-Fichero Modografico (modogr.asm) carga el modo grafico de la pantalla virtual en 320X200
 
-*2-Funcion Guardar, guarda en una variable auxiliar la dirección de la rutina de tratamiento de interrupción actual
+**2-Funcion Guardar, guarda en una variable auxiliar la dirección de la rutina de tratamiento de interrupción actual
 
-*3-Funcion Pintar_tablero, que a su vez llama al fichero dibujaFotograma (dfoto.asm)
+**3-Funcion Pintar_tablero, que a su vez llama al fichero dibujaFotograma (dfoto.asm)
 
-*4-Fichero Refrescar (refresca.asm)
+**4-Fichero Refrescar (refresca.asm)
 
-*5-Funcion terminar, la encargada de finalizar la ejecucion del programa
+**5-Funcion terminar, la encargada de finalizar la ejecucion del programa
 
-*6-Estados:
+**6-Estados:
 	-La X representa cualquier otra tecla o en caso de ser ESC iria al “estado” finaliza
 
 
 
-0	Estado CERO esquina superior izquierda cero:
+**0	Estado CERO esquina superior izquierda cero:
 
     CMP array_teclas[dch],1
 	    JnZ derecha_no
@@ -41,7 +41,7 @@
 
 
 
-1	Estado UNO esquina superior derecha uno:
+**1	Estado UNO esquina superior derecha uno:
 
     CMP array_teclas[izq],1
 	    JnZ izquierda_no
@@ -61,7 +61,7 @@
     MOv array_teclas[arr],0 ;limpiamos las teclas q sobran
     JMP uno
 
-2	Estado DOS esquina inferior izquierda dos:
+**2	Estado DOS esquina inferior izquierda dos:
 
     CMP array_teclas[arr],1
 	    JnZ arriba2_no
